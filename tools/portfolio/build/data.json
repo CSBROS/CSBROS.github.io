@@ -3,7 +3,7 @@
   "title": "3-Month Basis Portfolio",
   "inception": "2026-10-19",
   "launch": "2026-11-16",
-  "as_of": "2026-11-24",
+  "as_of": "2026-12-02",
   "bench_name": "Russell 2000",
   "bench_ticker": "IWM",
   "cycle": 1,
@@ -13,16 +13,16 @@
   "source": "Robinhood fills, positions and closes; IWM (Russell 2000 ETF) prices from Robinhood market data."
  },
  "live": {
-  "value": 98.79,
+  "value": 114.83,
   "start_value": 102.63,
   "cash": 7.92,
   "deposits": 0,
-  "pnl": -3.84,
-  "bench_value": 100.45,
-  "bench_pnl": -2.18,
-  "twr": -0.03741,
-  "bench_twr": -0.02125,
-  "alpha": -0.01616
+  "pnl": 12.2,
+  "bench_value": 104.14,
+  "bench_pnl": 1.51,
+  "twr": 0.11881,
+  "bench_twr": 0.01473,
+  "alpha": 0.10408
  },
  "pre": {
   "twr": -0.33469,
@@ -30,9 +30,9 @@
   "alpha": -0.31769
  },
  "inception": {
-  "twr": -0.35958,
-  "bench_twr": -0.03788,
-  "alpha": -0.32169
+  "twr": -0.25564,
+  "bench_twr": -0.00251,
+  "alpha": -0.25313
  },
  "series": [
   {
@@ -197,6 +197,51 @@
    "bench_live": 97.875,
    "value": 98.79,
    "bench_value": 100.45
+  },
+  {
+   "date": "2026-11-25",
+   "strategy": 63.386,
+   "bench": 96.835,
+   "strategy_live": 95.273,
+   "bench_live": 98.509,
+   "value": 97.78,
+   "bench_value": 101.1
+  },
+  {
+   "date": "2026-11-27",
+   "strategy": 64.894,
+   "bench": 98.607,
+   "strategy_live": 97.539,
+   "bench_live": 100.311,
+   "value": 100.11,
+   "bench_value": 102.95
+  },
+  {
+   "date": "2026-11-30",
+   "strategy": 65.53,
+   "bench": 98.539,
+   "strategy_live": 98.494,
+   "bench_live": 100.242,
+   "value": 101.09,
+   "bench_value": 102.88
+  },
+  {
+   "date": "2026-12-01",
+   "strategy": 69.231,
+   "bench": 99.23,
+   "strategy_live": 104.057,
+   "bench_live": 100.945,
+   "value": 106.8,
+   "bench_value": 103.6
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": 74.436,
+   "bench": 99.749,
+   "strategy_live": 111.881,
+   "bench_live": 101.473,
+   "value": 114.83,
+   "bench_value": 104.14
   }
  ],
  "open": [
@@ -205,45 +250,45 @@
    "name": "USA Rare Earth",
    "qty": 9.291482,
    "avg_cost": 8.0859,
-   "price": 6.68,
-   "value": 62.07,
+   "price": 8.135,
+   "value": 75.59,
    "cost": 75.13,
-   "pnl": -13.06,
-   "ret": -0.17387,
-   "bench_ret": -0.04194,
-   "alpha": -0.13193,
+   "pnl": 0.46,
+   "ret": 0.00607,
+   "bench_ret": -0.00673,
+   "alpha": 0.0128,
    "opened": "2026-11-09",
-   "weight": 0.6283
+   "weight": 0.6583
   },
   {
    "symbol": "CVU",
    "name": "CPI Aerostructures",
    "qty": 5.0,
    "avg_cost": 4.8,
-   "price": 4.48,
-   "value": 22.4,
+   "price": 4.82,
+   "value": 24.1,
    "cost": 24.0,
-   "pnl": -1.6,
-   "ret": -0.06667,
-   "bench_ret": -0.0535,
-   "alpha": -0.01317,
+   "pnl": 0.1,
+   "ret": 0.00417,
+   "bench_ret": -0.01871,
+   "alpha": 0.02287,
    "opened": "2026-11-09",
-   "weight": 0.2267
+   "weight": 0.2099
   },
   {
    "symbol": "PRZO",
    "name": "ParaZero Technologies",
    "qty": 20.0,
    "avg_cost": 0.4999,
-   "price": 0.3203,
-   "value": 6.41,
+   "price": 0.361,
+   "value": 7.22,
    "cost": 10.0,
-   "pnl": -3.59,
-   "ret": -0.35927,
-   "bench_ret": -0.0535,
-   "alpha": -0.30577,
+   "pnl": -2.78,
+   "ret": -0.27786,
+   "bench_ret": -0.01871,
+   "alpha": -0.25915,
    "opened": "2026-11-09",
-   "weight": 0.0649
+   "weight": 0.0629
   }
  ],
  "closed": [

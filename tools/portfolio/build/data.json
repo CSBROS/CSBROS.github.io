@@ -13,16 +13,16 @@
   "source": "Robinhood fills, positions and closes; IWM (Russell 2000 ETF) prices from Robinhood market data."
  },
  "live": {
-  "value": 158.36,
+  "value": 158.14,
   "start_value": 102.63,
-  "cash": 57.92,
+  "cash": 65.14,
   "deposits": 50.0,
-  "pnl": 5.73,
+  "pnl": 5.51,
   "bench_value": 153.56,
   "bench_pnl": 0.93,
-  "twr": 0.07557,
+  "twr": 0.0741,
   "bench_twr": 0.0109,
-  "alpha": 0.06467
+  "alpha": 0.0632
  },
  "pre": {
   "twr": -0.33469,
@@ -30,9 +30,9 @@
   "alpha": -0.31769
  },
  "inception": {
-  "twr": -0.28441,
+  "twr": -0.28539,
   "bench_twr": -0.00628,
-  "alpha": -0.27813
+  "alpha": -0.27911
  },
  "series": [
   {
@@ -254,11 +254,11 @@
   },
   {
    "date": "2026-12-04",
-   "strategy": 71.559,
+   "strategy": 71.461,
    "bench": 99.372,
-   "strategy_live": 107.557,
+   "strategy_live": 107.41,
    "bench_live": 101.09,
-   "value": 158.36,
+   "value": 158.14,
    "bench_value": 153.56
   }
  ],
@@ -276,7 +276,7 @@
    "bench_ret": -0.01078,
    "alpha": -0.06106,
    "opened": "2026-11-09",
-   "weight": 0.4403
+   "weight": 0.4409
   },
   {
    "symbol": "CVU",
@@ -291,22 +291,7 @@
    "bench_ret": -0.02271,
    "alpha": -0.00789,
    "opened": "2026-11-09",
-   "weight": 0.1469
-  },
-  {
-   "symbol": "PRZO",
-   "name": "ParaZero Technologies",
-   "qty": 20.0,
-   "avg_cost": 0.4999,
-   "price": 0.3719,
-   "value": 7.44,
-   "cost": 10.0,
-   "pnl": -2.56,
-   "ret": -0.25605,
-   "bench_ret": -0.02271,
-   "alpha": -0.23334,
-   "opened": "2026-11-09",
-   "weight": 0.047
+   "weight": 0.1471
   }
  ],
  "closed": [
@@ -348,6 +333,19 @@
    "ret": -0.07966,
    "bench_ret": 0.00321,
    "alpha": -0.08288
+  },
+  {
+   "symbol": "PRZO",
+   "name": "ParaZero Technologies",
+   "qty": 20.0,
+   "opened": "2026-11-09",
+   "closed": "2026-12-04",
+   "cost": 10.0,
+   "proceeds": 7.22,
+   "pnl": -2.78,
+   "ret": -0.27766,
+   "bench_ret": -0.02292,
+   "alpha": -0.25473
   }
  ],
  "fills": [
@@ -514,6 +512,17 @@
    "notional": 6.84,
    "bench": 265.05,
    "session": "regular_hours",
+   "record": "live"
+  },
+  {
+   "ts": "2026-12-04T21:18:29.61Z",
+   "symbol": "PRZO",
+   "side": "sell",
+   "qty": 20.0,
+   "price": 0.3611,
+   "notional": 7.22,
+   "bench": 275.77,
+   "session": "extended_hours",
    "record": "live"
   }
  ]
